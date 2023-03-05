@@ -1,1 +1,1 @@
-Thank You
+Discover the Pages 
